@@ -1,0 +1,1 @@
+Welcome to the TRENTOOL3_manual wiki! Please refer to the TRENTOOL [wiki](https://github.com/trentool/TRENTOOL3/wiki) and [homepage](http://trentool.github.io/TRENTOOL3/) for more information.
